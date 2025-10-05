@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\georg\\source\\repos\\ArcadeProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C585EE-D604-48AE-998B-02BBF1A9A749}|ArcadeProject\\ArcadeProject.vcxproj|C:\\Users\\georg\\source\\repos\\ArcadeProject\\ArcadeProject\\enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E4C585EE-D604-48AE-998B-02BBF1A9A749}|ArcadeProject\\ArcadeProject.vcxproj|solutionrelative:ArcadeProject\\enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C585EE-D604-48AE-998B-02BBF1A9A749}|ArcadeProject\\ArcadeProject.vcxproj|C:\\Users\\georg\\source\\repos\\ArcadeProject\\ArcadeProject\\gamestate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E4C585EE-D604-48AE-998B-02BBF1A9A749}|ArcadeProject\\ArcadeProject.vcxproj|solutionrelative:ArcadeProject\\gamestate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C585EE-D604-48AE-998B-02BBF1A9A749}|ArcadeProject\\ArcadeProject.vcxproj|C:\\Users\\georg\\source\\repos\\ArcadeProject\\ArcadeProject\\level.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E4C585EE-D604-48AE-998B-02BBF1A9A749}|ArcadeProject\\ArcadeProject.vcxproj|solutionrelative:ArcadeProject\\level.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C585EE-D604-48AE-998B-02BBF1A9A749}|ArcadeProject\\ArcadeProject.vcxproj|C:\\Users\\georg\\source\\repos\\ArcadeProject\\ArcadeProject\\gamestate.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E4C585EE-D604-48AE-998B-02BBF1A9A749}|ArcadeProject\\ArcadeProject.vcxproj|solutionrelative:ArcadeProject\\gamestate.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "enemy.cpp",
+              "DocumentMoniker": "C:\\Users\\georg\\source\\repos\\ArcadeProject\\ArcadeProject\\enemy.cpp",
+              "RelativeDocumentMoniker": "ArcadeProject\\enemy.cpp",
+              "ToolTip": "C:\\Users\\georg\\source\\repos\\ArcadeProject\\ArcadeProject\\enemy.cpp",
+              "RelativeToolTip": "ArcadeProject\\enemy.cpp",
+              "ViewState": "AgIAALIBAAAAAAAAAAAmwNkBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-05T20:33:54.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "gamestate.h",
+              "DocumentMoniker": "C:\\Users\\georg\\source\\repos\\ArcadeProject\\ArcadeProject\\gamestate.h",
+              "RelativeDocumentMoniker": "ArcadeProject\\gamestate.h",
+              "ToolTip": "C:\\Users\\georg\\source\\repos\\ArcadeProject\\ArcadeProject\\gamestate.h",
+              "RelativeToolTip": "ArcadeProject\\gamestate.h",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAADAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-01-18T18:13:55.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "gamestate.cpp",
+              "DocumentMoniker": "C:\\Users\\georg\\source\\repos\\ArcadeProject\\ArcadeProject\\gamestate.cpp",
+              "RelativeDocumentMoniker": "ArcadeProject\\gamestate.cpp",
+              "ToolTip": "C:\\Users\\georg\\source\\repos\\ArcadeProject\\ArcadeProject\\gamestate.cpp",
+              "RelativeToolTip": "ArcadeProject\\gamestate.cpp",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAkAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-01-18T18:06:48.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "level.cpp",
+              "DocumentMoniker": "C:\\Users\\georg\\source\\repos\\ArcadeProject\\ArcadeProject\\level.cpp",
+              "RelativeDocumentMoniker": "ArcadeProject\\level.cpp",
+              "ToolTip": "C:\\Users\\georg\\source\\repos\\ArcadeProject\\ArcadeProject\\level.cpp",
+              "RelativeToolTip": "ArcadeProject\\level.cpp",
+              "ViewState": "AgIAAEABAAAAAAAAAAAkwFsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-01-18T17:58:05.331Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
